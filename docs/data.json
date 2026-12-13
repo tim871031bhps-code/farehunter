@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-13T02:47:25+00:00",
+ "generated_at": "2026-12-13T17:26:58+00:00",
  "env": "aviasales",
  "totals": {
-  "observations": 389179,
+  "observations": 389287,
   "routes": 14,
-  "alerts_24h": 5
+  "alerts_24h": 6
  },
  "health": {
-  "checked_at": "2026-12-13T02:47:25+00:00",
+  "checked_at": "2026-12-13T17:26:58+00:00",
   "thresholds": {
    "stale_after_hours": 24.0,
    "dead_after_hours": 72.0
@@ -26,7 +26,7 @@
     "route": "TPE-NRT",
     "origin": "TPE",
     "destination": "NRT",
-    "last_observed_at": "2026-12-13T02:46:45+00:00",
+    "last_observed_at": "2026-12-13T17:26:24+00:00",
     "age_hours": 0.0,
     "status": "ok"
    },
@@ -34,7 +34,7 @@
     "route": "TPE-HND",
     "origin": "TPE",
     "destination": "HND",
-    "last_observed_at": "2026-12-13T02:46:52+00:00",
+    "last_observed_at": "2026-12-13T17:26:30+00:00",
     "age_hours": 0.0,
     "status": "ok"
    },
@@ -42,7 +42,7 @@
     "route": "TPE-NGO",
     "origin": "TPE",
     "destination": "NGO",
-    "last_observed_at": "2026-12-13T02:46:57+00:00",
+    "last_observed_at": "2026-12-13T17:26:34+00:00",
     "age_hours": 0.0,
     "status": "ok"
    },
@@ -50,7 +50,7 @@
     "route": "TPE-KIX",
     "origin": "TPE",
     "destination": "KIX",
-    "last_observed_at": "2026-12-13T02:47:07+00:00",
+    "last_observed_at": "2026-12-13T17:26:42+00:00",
     "age_hours": 0.0,
     "status": "ok"
    },
@@ -58,7 +58,7 @@
     "route": "TPE-FUK",
     "origin": "TPE",
     "destination": "FUK",
-    "last_observed_at": "2026-12-13T02:47:14+00:00",
+    "last_observed_at": "2026-12-13T17:26:49+00:00",
     "age_hours": 0.0,
     "status": "ok"
    },
@@ -66,7 +66,7 @@
     "route": "TPE-KMJ",
     "origin": "TPE",
     "destination": "KMJ",
-    "last_observed_at": "2026-12-13T02:47:16+00:00",
+    "last_observed_at": "2026-12-13T17:26:51+00:00",
     "age_hours": 0.0,
     "status": "ok"
    },
@@ -75,14 +75,14 @@
     "origin": "TPE",
     "destination": "TAK",
     "last_observed_at": "2026-12-11T20:44:05+00:00",
-    "age_hours": 30.1,
+    "age_hours": 44.7,
     "status": "stale"
    },
    {
     "route": "TPE-AOJ",
     "origin": "TPE",
     "destination": "AOJ",
-    "last_observed_at": "2026-12-13T02:47:21+00:00",
+    "last_observed_at": "2026-12-13T17:26:56+00:00",
     "age_hours": 0.0,
     "status": "ok"
    }
@@ -4627,9 +4627,9 @@
    "origin": "TPE",
    "destination": "AOJ",
    "stats": {
-    "n": 291,
+    "n": 292,
     "min": 12318.0,
-    "avg": 15913.3,
+    "avg": 15906.8,
     "median": 16135.0
    },
    "latest": [],
@@ -4878,9 +4878,9 @@
    "origin": "TPE",
    "destination": "FUK",
    "stats": {
-    "n": 2442,
+    "n": 2458,
     "min": 5818.0,
-    "avg": 10516.9,
+    "avg": 10519.9,
     "median": 9702.0
    },
    "latest": [
@@ -4957,11 +4957,11 @@
     {
      "depart_date": "2027-01-10",
      "return_date": "2027-01-12",
-     "price": 7586.0,
+     "price": 8734.0,
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:09+00:00",
+     "observed_at": "2026-12-13T17:26:44+00:00",
      "source": "aviasales"
     },
     {
@@ -4971,7 +4971,7 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:09+00:00",
+     "observed_at": "2026-12-13T17:26:44+00:00",
      "source": "aviasales"
     },
     {
@@ -5001,7 +5001,7 @@
      "currency": "TWD",
      "carriers": "JX",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:09+00:00",
+     "observed_at": "2026-12-13T17:26:44+00:00",
      "source": "aviasales",
      "full_price": 15480.0,
      "full_carriers": "JX"
@@ -5023,7 +5023,7 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:09+00:00",
+     "observed_at": "2026-12-13T17:26:44+00:00",
      "source": "aviasales"
     },
     {
@@ -5033,7 +5033,7 @@
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:10+00:00",
+     "observed_at": "2026-12-13T17:26:45+00:00",
      "source": "aviasales"
     },
     {
@@ -5093,7 +5093,7 @@
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:10+00:00",
+     "observed_at": "2026-12-13T17:26:45+00:00",
      "source": "aviasales"
     },
     {
@@ -5163,7 +5163,7 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:11+00:00",
+     "observed_at": "2026-12-13T17:26:46+00:00",
      "source": "aviasales"
     },
     {
@@ -5173,7 +5173,7 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:11+00:00",
+     "observed_at": "2026-12-13T17:26:46+00:00",
      "source": "aviasales"
     },
     {
@@ -5183,7 +5183,7 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:11+00:00",
+     "observed_at": "2026-12-13T17:26:46+00:00",
      "source": "aviasales"
     },
     {
@@ -5193,7 +5193,7 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:11+00:00",
+     "observed_at": "2026-12-13T17:26:46+00:00",
      "source": "aviasales"
     },
     {
@@ -5203,18 +5203,18 @@
      "currency": "TWD",
      "carriers": "AK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:11+00:00",
+     "observed_at": "2026-12-13T17:26:46+00:00",
      "source": "aviasales"
     }
    ],
    "current": {
     "state": "fresh_estimate",
-    "price": 7586.0,
+    "price": 7945.0,
     "source": "aviasales",
-    "observed_at": "2026-12-13T02:47:09+00:00",
+    "observed_at": "2026-12-13T17:26:44+00:00",
     "age_hours": 0.0,
-    "depart_date": "2027-01-10",
-    "return_date": "2027-01-12",
+    "depart_date": "2027-01-12",
+    "return_date": "2027-01-14",
     "reference_price": null,
     "reference_source": null,
     "reference_observed_at": null,
@@ -5223,7 +5223,7 @@
     "eligible_for_cta": true,
     "eligible_for_route_primary": true,
     "last_observed_price": 9415.0,
-    "last_observed_at": "2026-12-13T02:47:11+00:00"
+    "last_observed_at": "2026-12-13T17:26:46+00:00"
    },
    "fsc_latest": {
     "depart_date": "2027-01-25",
@@ -5244,9 +5244,9 @@
     },
     {
      "ym": "2027-01",
-     "depart_date": "2027-01-10",
-     "return_date": "2027-01-12",
-     "price": 7586.0,
+     "depart_date": "2027-01-12",
+     "return_date": "2027-01-14",
+     "price": 7945.0,
      "carriers": "AK",
      "source": "aviasales"
     },
@@ -5522,9 +5522,9 @@
    "origin": "TPE",
    "destination": "HND",
    "stats": {
-    "n": 6547,
+    "n": 6580,
     "min": 7926.0,
-    "avg": 13036.8,
+    "avg": 13033.3,
     "median": 11886.0
    },
    "latest": [
@@ -5545,7 +5545,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5565,7 +5565,7 @@
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5635,7 +5635,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5645,7 +5645,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5655,7 +5655,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5676,6 +5676,16 @@
      "carriers": "MM",
      "stops": 0,
      "observed_at": "2026-12-11T03:19:00+00:00",
+     "source": "aviasales"
+    },
+    {
+     "depart_date": "2027-01-20",
+     "return_date": "2027-01-30",
+     "price": 17251.0,
+     "currency": "TWD",
+     "carriers": "IT",
+     "stops": 0,
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5705,7 +5715,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5725,7 +5735,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:26+00:00",
      "source": "aviasales"
     },
     {
@@ -5775,7 +5785,7 @@
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5839,7 +5849,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5859,7 +5869,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5909,7 +5919,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5919,7 +5929,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5939,7 +5949,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5955,11 +5965,11 @@
     {
      "depart_date": "2027-02-22",
      "return_date": "2027-02-26",
-     "price": 10827.0,
+     "price": 10612.0,
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:48+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5969,7 +5979,7 @@
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:49+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -5979,7 +5989,7 @@
      "currency": "TWD",
      "carriers": "IT",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:49+00:00",
+     "observed_at": "2026-12-13T17:26:27+00:00",
      "source": "aviasales"
     },
     {
@@ -6067,7 +6077,7 @@
     "state": "fresh_estimate",
     "price": 8538.0,
     "source": "aviasales",
-    "observed_at": "2026-12-13T02:46:48+00:00",
+    "observed_at": "2026-12-13T17:26:27+00:00",
     "age_hours": 0.0,
     "depart_date": "2027-02-17",
     "return_date": "2027-02-24",
@@ -6078,8 +6088,8 @@
     "eligible_for_hero": true,
     "eligible_for_cta": true,
     "eligible_for_route_primary": true,
-    "last_observed_price": 12157.0,
-    "last_observed_at": "2026-12-13T02:46:49+00:00"
+    "last_observed_price": 16952.0,
+    "last_observed_at": "2026-12-13T17:26:27+00:00"
    },
    "fsc_latest": {
     "depart_date": "2027-04-03",
@@ -6386,7 +6396,7 @@
    "origin": "TPE",
    "destination": "KIX",
    "stats": {
-    "n": 77755,
+    "n": 77770,
     "min": 5535.0,
     "avg": 9820.4,
     "median": 8770.0
@@ -6565,7 +6575,7 @@
      "currency": "TWD",
      "carriers": "GK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:00+00:00",
+     "observed_at": "2026-12-13T17:26:37+00:00",
      "source": "aviasales"
     },
     {
@@ -6887,7 +6897,7 @@
      "currency": "TWD",
      "carriers": "VZ",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:01+00:00",
+     "observed_at": "2026-12-13T17:26:38+00:00",
      "source": "aviasales"
     },
     {
@@ -7061,7 +7071,7 @@
     "state": "fresh_estimate",
     "price": 8137.0,
     "source": "aviasales",
-    "observed_at": "2026-12-13T02:47:01+00:00",
+    "observed_at": "2026-12-13T17:26:38+00:00",
     "age_hours": 0.0,
     "depart_date": "2027-02-22",
     "return_date": "2027-02-26",
@@ -7073,7 +7083,7 @@
     "eligible_for_cta": true,
     "eligible_for_route_primary": true,
     "last_observed_price": 8137.0,
-    "last_observed_at": "2026-12-13T02:47:01+00:00"
+    "last_observed_at": "2026-12-13T17:26:38+00:00"
    },
    "fsc_latest": null,
    "insight": null,
@@ -7806,7 +7816,7 @@
     },
     {
      "day": "2026-12-13",
-     "min_price": 6640.0
+     "min_price": 6546.0
     }
    ]
   },
@@ -7814,9 +7824,9 @@
    "origin": "TPE",
    "destination": "KMJ",
    "stats": {
-    "n": 1002,
-    "min": 10082.0,
-    "avg": 11546.6,
+    "n": 1005,
+    "min": 8970.0,
+    "avg": 11543.4,
     "median": 10896.0
    },
    "latest": [
@@ -7935,7 +7945,7 @@
      "currency": "TWD",
      "carriers": "JX",
      "stops": 0,
-     "observed_at": "2026-12-13T02:47:16+00:00",
+     "observed_at": "2026-12-13T17:26:51+00:00",
      "source": "aviasales",
      "full_price": 10760.0,
      "full_carriers": "JX"
@@ -7957,7 +7967,7 @@
     "state": "fresh_estimate",
     "price": 10760.0,
     "source": "aviasales",
-    "observed_at": "2026-12-13T02:47:16+00:00",
+    "observed_at": "2026-12-13T17:26:51+00:00",
     "age_hours": 0.0,
     "depart_date": "2027-03-08",
     "return_date": "2027-03-13",
@@ -7969,14 +7979,14 @@
     "eligible_for_cta": true,
     "eligible_for_route_primary": true,
     "last_observed_price": 10760.0,
-    "last_observed_at": "2026-12-13T02:47:16+00:00"
+    "last_observed_at": "2026-12-13T17:26:51+00:00"
    },
    "fsc_latest": {
-    "depart_date": "2026-12-28",
-    "return_date": "2027-01-01",
-    "price": 10375.0,
+    "depart_date": "2027-01-02",
+    "return_date": "2027-01-06",
+    "price": 8970.0,
     "carriers": "JX",
-    "observed_at": "2026-12-06T07:17:27+00:00"
+    "observed_at": "2026-12-13T17:26:50+00:00"
    },
    "insight": null,
    "monthly": [
@@ -7992,7 +8002,7 @@
      "ym": "2027-01",
      "depart_date": "2027-01-02",
      "return_date": "2027-01-06",
-     "price": 10474.0,
+     "price": 8970.0,
      "carriers": "JX",
      "source": "aviasales"
     },
@@ -8252,7 +8262,7 @@
     },
     {
      "day": "2026-12-13",
-     "min_price": 10760.0
+     "min_price": 8970.0
     }
    ]
   },
@@ -8260,9 +8270,9 @@
    "origin": "TPE",
    "destination": "NGO",
    "stats": {
-    "n": 1580,
+    "n": 1583,
     "min": 7740.0,
-    "avg": 12156.0,
+    "avg": 12152.6,
     "median": 11114.0
    },
    "latest": [
@@ -8464,9 +8474,9 @@
    "monthly": [
     {
      "ym": "2026-12",
-     "depart_date": "2026-12-27",
-     "return_date": "2026-12-31",
-     "price": 7978.0,
+     "depart_date": "2026-12-29",
+     "return_date": "2027-01-05",
+     "price": 8265.0,
      "carriers": "MM",
      "source": "aviasales"
     },
@@ -8742,9 +8752,9 @@
    "origin": "TPE",
    "destination": "NRT",
    "stats": {
-    "n": 121264,
+    "n": 121297,
     "min": 5612.0,
-    "avg": 10690.2,
+    "avg": 10690.3,
     "median": 9683.0
    },
    "latest": [
@@ -8775,7 +8785,7 @@
      "currency": "TWD",
      "carriers": "SL",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -8795,7 +8805,7 @@
      "currency": "TWD",
      "carriers": "SL",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -8867,7 +8877,7 @@
      "currency": "TWD",
      "carriers": "SL",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -8877,7 +8887,7 @@
      "currency": "TWD",
      "carriers": "SL",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales",
      "full_price": 14347.0,
      "full_carriers": "JX"
@@ -8889,7 +8899,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -8925,6 +8935,16 @@
      "source": "aviasales"
     },
     {
+     "depart_date": "2027-01-20",
+     "return_date": "2027-01-30",
+     "price": 16650.0,
+     "currency": "TWD",
+     "carriers": "TR",
+     "stops": 0,
+     "observed_at": "2026-12-13T17:26:20+00:00",
+     "source": "aviasales"
+    },
+    {
      "depart_date": "2027-01-21",
      "return_date": "2027-01-29",
      "price": 16667.0,
@@ -8955,7 +8975,7 @@
      "currency": "TWD",
      "carriers": "TR",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -8975,7 +8995,7 @@
      "currency": "TWD",
      "carriers": "GK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:37+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9056,7 +9076,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:39+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9129,7 +9149,7 @@
      "currency": "TWD",
      "carriers": "ZG",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales",
      "full_price": 19904.0,
      "full_carriers": "JL"
@@ -9151,7 +9171,7 @@
      "currency": "TWD",
      "carriers": "TR",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9215,7 +9235,7 @@
      "currency": "TWD",
      "carriers": "TR",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9225,7 +9245,7 @@
      "currency": "TWD",
      "carriers": "MM",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9247,7 +9267,7 @@
      "currency": "TWD",
      "carriers": "TR",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9263,11 +9283,11 @@
     {
      "depart_date": "2027-02-22",
      "return_date": "2027-02-26",
-     "price": 8406.0,
+     "price": 9158.0,
      "currency": "TWD",
      "carriers": "TR",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9277,7 +9297,7 @@
      "currency": "TWD",
      "carriers": "TR",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9287,7 +9307,7 @@
      "currency": "TWD",
      "carriers": "GK",
      "stops": 0,
-     "observed_at": "2026-12-13T02:46:40+00:00",
+     "observed_at": "2026-12-13T17:26:20+00:00",
      "source": "aviasales"
     },
     {
@@ -9451,7 +9471,7 @@
     "state": "fresh_estimate",
     "price": 7739.0,
     "source": "aviasales",
-    "observed_at": "2026-12-13T02:46:40+00:00",
+    "observed_at": "2026-12-13T17:26:20+00:00",
     "age_hours": 0.0,
     "depart_date": "2027-02-20",
     "return_date": "2027-03-20",
@@ -9462,8 +9482,8 @@
     "eligible_for_hero": true,
     "eligible_for_cta": true,
     "eligible_for_route_primary": true,
-    "last_observed_price": 9659.0,
-    "last_observed_at": "2026-12-13T02:46:40+00:00"
+    "last_observed_price": 11574.0,
+    "last_observed_at": "2026-12-13T17:26:20+00:00"
    },
    "fsc_latest": null,
    "insight": null,
@@ -10494,6 +10514,30 @@
  "alerts": [
   {
    "origin": "TPE",
+   "destination": "KMJ",
+   "depart_date": "2027-01-02",
+   "price": 8970.0,
+   "reason": "absolute",
+   "sent_at": "2026-12-13 17:26:50"
+  },
+  {
+   "origin": "TPE",
+   "destination": "FUK",
+   "depart_date": "2026-12-17",
+   "price": 10656.0,
+   "reason": "absolute",
+   "sent_at": "2026-12-13 17:26:44"
+  },
+  {
+   "origin": "TPE",
+   "destination": "KIX",
+   "depart_date": "2026-12-27",
+   "price": 6546.0,
+   "reason": "absolute",
+   "sent_at": "2026-12-13 17:26:36"
+  },
+  {
+   "origin": "TPE",
    "destination": "FUK",
    "depart_date": "2027-09-27",
    "price": 9136.0,
@@ -10627,30 +10671,6 @@
    "price": 12900.0,
    "reason": "absolute",
    "sent_at": "2026-12-11 03:19:00"
-  },
-  {
-   "origin": "TPE",
-   "destination": "NRT",
-   "depart_date": "2027-04-15",
-   "price": 8281.0,
-   "reason": "absolute",
-   "sent_at": "2026-12-11 03:18:56"
-  },
-  {
-   "origin": "TPE",
-   "destination": "NRT",
-   "depart_date": "2027-01-05",
-   "price": 11279.0,
-   "reason": "absolute",
-   "sent_at": "2026-12-11 03:18:52"
-  },
-  {
-   "origin": "TPE",
-   "destination": "NGO",
-   "depart_date": "2027-05-29",
-   "price": 10789.0,
-   "reason": "absolute",
-   "sent_at": "2026-12-10 09:26:48"
   }
  ],
  "cheap_days": [
@@ -10663,7 +10683,7 @@
    "discount_pct": 31.2,
    "neighbours": 6,
    "notable": true,
-   "observed_at": "2026-12-13T02:46:40+00:00",
+   "observed_at": "2026-12-13T17:26:20+00:00",
    "return_date": "2027-02-17",
    "source": "aviasales"
   },
@@ -10676,7 +10696,7 @@
    "discount_pct": 29.8,
    "neighbours": 7,
    "notable": false,
-   "observed_at": "2026-12-13T02:46:48+00:00",
+   "observed_at": "2026-12-13T17:26:27+00:00",
    "return_date": "2027-02-24",
    "source": "aviasales"
   },
@@ -10689,7 +10709,7 @@
    "discount_pct": 22.3,
    "neighbours": 6,
    "notable": false,
-   "observed_at": "2026-12-13T02:46:40+00:00",
+   "observed_at": "2026-12-13T17:26:20+00:00",
    "return_date": "2027-03-20",
    "source": "aviasales"
   },
@@ -10702,7 +10722,7 @@
    "discount_pct": 21.8,
    "neighbours": 7,
    "notable": false,
-   "observed_at": "2026-12-13T02:46:48+00:00",
+   "observed_at": "2026-12-13T17:26:27+00:00",
    "return_date": "2027-03-14",
    "source": "aviasales"
   },
@@ -10715,20 +10735,20 @@
    "discount_pct": 19.1,
    "neighbours": 6,
    "notable": false,
-   "observed_at": "2026-12-13T02:46:48+00:00",
+   "observed_at": "2026-12-13T17:26:27+00:00",
    "return_date": "2027-02-17",
    "source": "aviasales"
   },
   {
    "origin": "TPE",
-   "destination": "NRT",
+   "destination": "HND",
    "depart_date": "2026-12-28",
-   "price": 8522.0,
-   "neighbour_median": 10097.5,
-   "discount_pct": 15.6,
-   "neighbours": 6,
+   "price": 10584.0,
+   "neighbour_median": 12666.0,
+   "discount_pct": 16.4,
+   "neighbours": 7,
    "notable": false,
-   "observed_at": "2026-12-13T02:46:37+00:00",
+   "observed_at": "2026-12-13T17:26:25+00:00",
    "return_date": "2027-01-01",
    "source": "aviasales"
   }
