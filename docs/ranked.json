@@ -1,7 +1,7 @@
 {
  "schema": "fie-v2",
  "engine": "recommendation-engine-v1",
- "generated_at": "2026-12-23T00:23:19+00:00",
+ "generated_at": "2026-12-23T20:36:38+00:00",
  "weights": {
   "price": 0.35000000000000003,
   "duration": 0.15000000000000002,
@@ -58,7 +58,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 11%（價格 61）、直飛、飛行 3h55m（時間 50）、資料152 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 58、信心 High。",
+    "explanation": "比中位價便宜 11%（價格 61）、直飛、飛行 3h55m（時間 50）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 58、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -66,7 +66,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-23T12:11:54+00:00",
-     "observed_age": "152 天前",
+     "observed_age": "153 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -75,7 +75,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -115,7 +115,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 26%，屬近期低點（價格 76）、直飛、飛行 4h10m（時間 0）、資料168 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 56、信心 High。",
+    "explanation": "比中位價便宜 26%，屬近期低點（價格 76）、直飛、飛行 4h10m（時間 0）、資料169 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 56、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -123,7 +123,7 @@
      "depart_date": "2027-03-05",
      "return_date": "2027-03-10",
      "observed_at": "2026-07-07T13:57:29+00:00",
-     "observed_age": "168 天前",
+     "observed_age": "169 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -132,7 +132,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": {
@@ -172,7 +172,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "高於中位價 36%（價格 13）、直飛、飛行 3h40m（時間 100）、資料62 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 46、信心 High。",
+    "explanation": "高於中位價 36%（價格 13）、直飛、飛行 3h40m（時間 100）、資料63 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 46、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -180,7 +180,7 @@
      "depart_date": "2027-02-26",
      "return_date": "2027-03-03",
      "observed_at": "2026-10-21T11:38:52+00:00",
-     "observed_age": "62 天前",
+     "observed_age": "63 天前",
      "ranking_rule": "FIE v1 · FASTEST · 飛行時間最短",
      "weights": {
       "price": 0.4,
@@ -189,7 +189,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "cheapest_option": {
@@ -229,7 +229,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 26%，屬近期低點（價格 76）、直飛、飛行 4h10m（時間 0）、資料168 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 56、信心 High。",
+    "explanation": "比中位價便宜 26%，屬近期低點（價格 76）、直飛、飛行 4h10m（時間 0）、資料169 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 56、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -237,7 +237,7 @@
      "depart_date": "2027-03-05",
      "return_date": "2027-03-10",
      "observed_at": "2026-07-07T13:57:29+00:00",
-     "observed_age": "168 天前",
+     "observed_age": "169 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -246,7 +246,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -702,7 +702,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 41%，屬近期低點（價格 85）、直飛、飛行 2h30m（時間 0）、資料123 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 60、信心 High。",
+    "explanation": "比中位價便宜 41%，屬近期低點（價格 85）、直飛、飛行 2h30m（時間 0）、資料124 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 60、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -710,7 +710,7 @@
      "depart_date": "2027-02-19",
      "return_date": "2027-02-24",
      "observed_at": "2026-08-21T07:01:42+00:00",
-     "observed_age": "123 天前",
+     "observed_age": "124 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -719,7 +719,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -759,7 +759,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 41%，屬近期低點（價格 85）、直飛、飛行 2h30m（時間 0）、資料123 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 60、信心 High。",
+    "explanation": "比中位價便宜 41%，屬近期低點（價格 85）、直飛、飛行 2h30m（時間 0）、資料124 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 60、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -767,7 +767,7 @@
      "depart_date": "2027-02-19",
      "return_date": "2027-02-24",
      "observed_at": "2026-08-21T07:01:42+00:00",
-     "observed_age": "123 天前",
+     "observed_age": "124 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -776,7 +776,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": {
@@ -816,7 +816,7 @@
     },
     "stars": 1,
     "confidence": "High",
-    "explanation": "高於中位價 181%（價格 0）、直飛、飛行 2h25m（時間 100）、資料152 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 41、信心 High。",
+    "explanation": "高於中位價 181%（價格 0）、直飛、飛行 2h25m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 41、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -824,7 +824,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-23T12:11:58+00:00",
-     "observed_age": "152 天前",
+     "observed_age": "153 天前",
      "ranking_rule": "FIE v1 · FASTEST · 飛行時間最短",
      "weights": {
       "price": 0.4,
@@ -833,7 +833,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "cheapest_option": {
@@ -873,7 +873,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 41%，屬近期低點（價格 85）、直飛、飛行 2h30m（時間 0）、資料123 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 60、信心 High。",
+    "explanation": "比中位價便宜 41%，屬近期低點（價格 85）、直飛、飛行 2h30m（時間 0）、資料124 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 60、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -881,7 +881,7 @@
      "depart_date": "2027-02-19",
      "return_date": "2027-02-24",
      "observed_at": "2026-08-21T07:01:42+00:00",
-     "observed_age": "123 天前",
+     "observed_age": "124 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -890,7 +890,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -1501,7 +1501,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行 2h45m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
+    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行 2h45m（時間 100）、資料154 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -1509,7 +1509,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-22T12:14:08+00:00",
-     "observed_age": "153 天前",
+     "observed_age": "154 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -1518,7 +1518,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -1558,7 +1558,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行 2h45m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
+    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行 2h45m（時間 100）、資料154 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -1566,7 +1566,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-22T12:14:08+00:00",
-     "observed_age": "153 天前",
+     "observed_age": "154 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -1575,7 +1575,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": {
@@ -1615,7 +1615,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行 2h45m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
+    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行 2h45m（時間 100）、資料154 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -1623,7 +1623,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-22T12:14:08+00:00",
-     "observed_age": "153 天前",
+     "observed_age": "154 天前",
      "ranking_rule": "FIE v1 · FASTEST · 飛行時間最短",
      "weights": {
       "price": 0.4,
@@ -1632,7 +1632,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "cheapest_option": {
@@ -1689,7 +1689,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -2610,7 +2610,7 @@
     },
     "stars": 1,
     "confidence": "Medium",
-    "explanation": "高於中位價 145%（價格 0）、直飛、飛行時間資料累積中、資料125 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
+    "explanation": "高於中位價 145%（價格 0）、直飛、飛行時間資料累積中、資料126 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -2618,7 +2618,7 @@
      "depart_date": "2027-02-08",
      "return_date": "2027-02-17",
      "observed_at": "2026-08-19T08:17:57+00:00",
-     "observed_age": "125 天前",
+     "observed_age": "126 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -2627,7 +2627,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -2667,7 +2667,7 @@
     },
     "stars": 1,
     "confidence": "Medium",
-    "explanation": "高於中位價 145%（價格 0）、直飛、飛行時間資料累積中、資料125 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
+    "explanation": "高於中位價 145%（價格 0）、直飛、飛行時間資料累積中、資料126 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -2675,7 +2675,7 @@
      "depart_date": "2027-02-08",
      "return_date": "2027-02-17",
      "observed_at": "2026-08-19T08:17:57+00:00",
-     "observed_age": "125 天前",
+     "observed_age": "126 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -2684,7 +2684,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": null,
@@ -2725,7 +2725,7 @@
     },
     "stars": 1,
     "confidence": "Medium",
-    "explanation": "高於中位價 145%（價格 0）、直飛、飛行時間資料累積中、資料125 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
+    "explanation": "高於中位價 145%（價格 0）、直飛、飛行時間資料累積中、資料126 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -2733,7 +2733,7 @@
      "depart_date": "2027-02-08",
      "return_date": "2027-02-17",
      "observed_at": "2026-08-19T08:17:57+00:00",
-     "observed_age": "125 天前",
+     "observed_age": "126 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -2742,7 +2742,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -2826,7 +2826,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "約在中位價（價格 46）、直飛、飛行 3h10m（時間 100）、資料169 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 59、信心 High。",
+    "explanation": "約在中位價（價格 46）、直飛、飛行 3h10m（時間 100）、資料170 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 59、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -2834,7 +2834,7 @@
      "depart_date": "2027-03-05",
      "return_date": "2027-03-10",
      "observed_at": "2026-07-06T17:18:50+00:00",
-     "observed_age": "169 天前",
+     "observed_age": "170 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -2843,7 +2843,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -2883,7 +2883,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 12%（價格 68）、直飛、飛行 3h30m（時間 0）、資料62 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 53、信心 High。",
+    "explanation": "比中位價便宜 12%（價格 68）、直飛、飛行 3h30m（時間 0）、資料63 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 53、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -2891,7 +2891,7 @@
      "depart_date": "2027-02-26",
      "return_date": "2027-03-03",
      "observed_at": "2026-10-21T11:38:42+00:00",
-     "observed_age": "62 天前",
+     "observed_age": "63 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -2900,7 +2900,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": {
@@ -2940,7 +2940,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "約在中位價（價格 46）、直飛、飛行 3h10m（時間 100）、資料169 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 59、信心 High。",
+    "explanation": "約在中位價（價格 46）、直飛、飛行 3h10m（時間 100）、資料170 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 59、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -2948,7 +2948,7 @@
      "depart_date": "2027-03-05",
      "return_date": "2027-03-10",
      "observed_at": "2026-07-06T17:18:50+00:00",
-     "observed_age": "169 天前",
+     "observed_age": "170 天前",
      "ranking_rule": "FIE v1 · FASTEST · 飛行時間最短",
      "weights": {
       "price": 0.4,
@@ -2957,7 +2957,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "cheapest_option": {
@@ -2997,7 +2997,7 @@
     },
     "stars": 2,
     "confidence": "High",
-    "explanation": "比中位價便宜 12%（價格 68）、直飛、飛行 3h30m（時間 0）、資料62 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 53、信心 High。",
+    "explanation": "比中位價便宜 12%（價格 68）、直飛、飛行 3h30m（時間 0）、資料63 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 53、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -3005,7 +3005,7 @@
      "depart_date": "2027-02-26",
      "return_date": "2027-03-03",
      "observed_at": "2026-10-21T11:38:42+00:00",
-     "observed_age": "62 天前",
+     "observed_age": "63 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -3014,7 +3014,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -4586,7 +4586,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 67）、直飛、飛行 1h40m（時間 100）、資料64 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 67）、直飛、飛行 1h40m（時間 100）、資料65 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -4594,7 +4594,7 @@
      "depart_date": "2027-01-15",
      "return_date": "2027-01-20",
      "observed_at": "2026-10-19T12:56:49+00:00",
-     "observed_age": "64 天前",
+     "observed_age": "65 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -4603,7 +4603,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -4643,7 +4643,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 67）、直飛、飛行 1h40m（時間 100）、資料64 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 67）、直飛、飛行 1h40m（時間 100）、資料65 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -4651,7 +4651,7 @@
      "depart_date": "2027-01-15",
      "return_date": "2027-01-20",
      "observed_at": "2026-10-19T12:56:49+00:00",
-     "observed_age": "64 天前",
+     "observed_age": "65 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -4660,7 +4660,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": {
@@ -4700,7 +4700,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 67）、直飛、飛行 1h40m（時間 100）、資料64 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 67）、直飛、飛行 1h40m（時間 100）、資料65 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 68、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -4708,7 +4708,7 @@
      "depart_date": "2027-01-15",
      "return_date": "2027-01-20",
      "observed_at": "2026-10-19T12:56:49+00:00",
-     "observed_age": "64 天前",
+     "observed_age": "65 天前",
      "ranking_rule": "FIE v1 · FASTEST · 飛行時間最短",
      "weights": {
       "price": 0.4,
@@ -4717,7 +4717,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "cheapest_option": {
@@ -4757,7 +4757,7 @@
     },
     "stars": 2,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 24%，屬近期低點（價格 75）、直飛、飛行時間資料累積中、資料100 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 56、信心 Medium。",
+    "explanation": "比中位價便宜 24%，屬近期低點（價格 75）、直飛、飛行時間資料累積中、資料101 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 56、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -4765,7 +4765,7 @@
      "depart_date": "2027-01-19",
      "return_date": "2027-01-22",
      "observed_at": "2026-09-13T10:18:03+00:00",
-     "observed_age": "100 天前",
+     "observed_age": "101 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -4774,7 +4774,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -5470,7 +5470,7 @@
    "route_stats": {
     "min": 5818.0,
     "median": 9605.0,
-    "n": 2744
+    "n": 2750
    },
    "best_option": {
     "price": 8784.0,
@@ -5486,7 +5486,7 @@
     "arrival_time": null,
     "depart_date": "2027-02-21",
     "return_date": "2027-02-26",
-    "observed_at": "2026-12-23T00:23:06+00:00",
+    "observed_at": "2026-12-23T20:36:23+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -5516,7 +5516,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-02-21",
      "return_date": "2027-02-26",
-     "observed_at": "2026-12-23T00:23:06+00:00",
+     "observed_at": "2026-12-23T20:36:23+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
@@ -5526,7 +5526,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
@@ -5543,7 +5543,7 @@
     "arrival_time": null,
     "depart_date": "2027-02-21",
     "return_date": "2027-02-26",
-    "observed_at": "2026-12-23T00:23:06+00:00",
+    "observed_at": "2026-12-23T20:36:23+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -5573,7 +5573,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-02-21",
      "return_date": "2027-02-26",
-     "observed_at": "2026-12-23T00:23:06+00:00",
+     "observed_at": "2026-12-23T20:36:23+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
@@ -5583,7 +5583,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": null,
@@ -5624,7 +5624,7 @@
     },
     "stars": 2,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行時間資料累積中、資料25 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 53、信心 Medium。",
+    "explanation": "比中位價便宜 14%（價格 68）、直飛、飛行時間資料累積中、資料26 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 53、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -5632,7 +5632,7 @@
      "depart_date": "2027-02-16",
      "return_date": "2027-02-22",
      "observed_at": "2026-11-27T08:11:19+00:00",
-     "observed_age": "25 天前",
+     "observed_age": "26 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -5641,7 +5641,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
@@ -5659,7 +5659,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-21",
      "return_date": "2027-02-26",
-     "observed_at": "2026-12-23T00:23:06+00:00",
+     "observed_at": "2026-12-23T20:36:23+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -6000,7 +6000,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-24",
      "return_date": "2027-03-02",
-     "observed_at": "2026-12-23T00:23:06+00:00",
+     "observed_at": "2026-12-23T20:36:23+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -6093,7 +6093,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-01",
      "return_date": "2027-02-10",
-     "observed_at": "2026-12-23T00:23:06+00:00",
+     "observed_at": "2026-12-23T20:36:23+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -6457,14 +6457,14 @@
    "route": "TPE-HND",
    "origin": "TPE",
    "destination": "HND",
-   "n_offers": 52,
+   "n_offers": 53,
    "route_stats": {
     "min": 7510.0,
     "median": 11896.0,
-    "n": 7390
+    "n": 7421
    },
    "best_option": {
-    "price": 9618.0,
+    "price": 9117.0,
     "currency": "TWD",
     "route": "TPE-HND",
     "source": "aviasales",
@@ -6477,22 +6477,22 @@
     "arrival_time": null,
     "depart_date": "2027-02-18",
     "return_date": "2027-03-14",
-    "observed_at": "2026-12-23T00:22:51+00:00",
+    "observed_at": "2026-12-23T20:36:00+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
-    "score": 0.8173,
+    "score": 0.8277,
     "score_components": {
-     "price": 0.9359,
+     "price": 0.9656,
      "duration": 0.5,
      "stops": 1.0,
      "airline": 0.6,
-     "freshness": 0.9988,
+     "freshness": 0.9984,
      "reliability": 0.55
     },
-    "decision_score": 72,
+    "decision_score": 75,
     "subscores": {
-     "price": 76,
+     "price": 82,
      "freshness": 100,
      "duration": 50,
      "source_reliability": 55,
@@ -6500,14 +6500,14 @@
     },
     "stars": 3,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 19%，屬近期低點（價格 76）、直飛、飛行時間資料累積中、資料1 分鐘前由 Travelpayouts / Aviasales 快取 更新（新鮮度 100、來源可信度 55）。綜合決策分 72、信心 Medium。",
+    "explanation": "比中位價便宜 23%，屬近期低點（價格 82）、直飛、飛行時間資料累積中、資料1 分鐘前由 Travelpayouts / Aviasales 快取 更新（新鮮度 100、來源可信度 55）。綜合決策分 75、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
      "provider": "travelpayouts",
      "depart_date": "2027-02-18",
      "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
@@ -6517,11 +6517,11 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "value_option": {
-    "price": 9618.0,
+    "price": 9117.0,
     "currency": "TWD",
     "route": "TPE-HND",
     "source": "aviasales",
@@ -6534,22 +6534,22 @@
     "arrival_time": null,
     "depart_date": "2027-02-18",
     "return_date": "2027-03-14",
-    "observed_at": "2026-12-23T00:22:51+00:00",
+    "observed_at": "2026-12-23T20:36:00+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
-    "score": 0.8173,
+    "score": 0.8277,
     "score_components": {
-     "price": 0.9359,
+     "price": 0.9656,
      "duration": 0.5,
      "stops": 1.0,
      "airline": 0.6,
-     "freshness": 0.9988,
+     "freshness": 0.9984,
      "reliability": 0.55
     },
-    "decision_score": 72,
+    "decision_score": 75,
     "subscores": {
-     "price": 76,
+     "price": 82,
      "freshness": 100,
      "duration": 50,
      "source_reliability": 55,
@@ -6557,14 +6557,14 @@
     },
     "stars": 3,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 19%，屬近期低點（價格 76）、直飛、飛行時間資料累積中、資料1 分鐘前由 Travelpayouts / Aviasales 快取 更新（新鮮度 100、來源可信度 55）。綜合決策分 72、信心 Medium。",
+    "explanation": "比中位價便宜 23%，屬近期低點（價格 82）、直飛、飛行時間資料累積中、資料1 分鐘前由 Travelpayouts / Aviasales 快取 更新（新鮮度 100、來源可信度 55）。綜合決策分 75、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
      "provider": "travelpayouts",
      "depart_date": "2027-02-18",
      "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
@@ -6574,7 +6574,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "fastest_option": null,
@@ -6615,7 +6615,7 @@
     },
     "stars": 3,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 28%，屬近期低點（價格 88）、直飛、飛行時間資料累積中、資料8 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 61、信心 Medium。",
+    "explanation": "比中位價便宜 28%，屬近期低點（價格 88）、直飛、飛行時間資料累積中、資料9 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 61、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -6623,7 +6623,7 @@
      "depart_date": "2027-02-17",
      "return_date": "2027-02-24",
      "observed_at": "2026-12-14T07:43:10+00:00",
-     "observed_age": "8 天前",
+     "observed_age": "9 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -6632,12 +6632,12 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:37+00:00"
     }
    },
    "ranked_results": [
     {
-     "price": 9618.0,
+     "price": 9117.0,
      "currency": "TWD",
      "route": "TPE-HND",
      "source": "aviasales",
@@ -6650,20 +6650,20 @@
      "arrival_time": null,
      "depart_date": "2027-02-18",
      "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.8173,
+     "score": 0.8277,
      "score_components": {
-      "price": 0.9359,
+      "price": 0.9656,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
-     "decision_score": 72,
+     "decision_score": 75,
      "stars": 3,
      "confidence": "Medium"
     },
@@ -6681,17 +6681,17 @@
      "arrival_time": null,
      "depart_date": "2027-02-19",
      "return_date": "2027-02-23",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.8058,
+     "score": 0.8057,
      "score_components": {
       "price": 0.903,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
      "decision_score": 70,
@@ -6712,17 +6712,17 @@
      "arrival_time": null,
      "depart_date": "2027-03-11",
      "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:01+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7976,
+     "score": 0.7975,
      "score_components": {
       "price": 0.8795,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9985,
       "reliability": 0.55
      },
      "decision_score": 68,
@@ -6743,51 +6743,20 @@
      "arrival_time": null,
      "depart_date": "2027-03-15",
      "return_date": "2027-03-22",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:01+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7948,
+     "score": 0.7947,
      "score_components": {
       "price": 0.8658,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.62,
-      "freshness": 0.9988,
+      "freshness": 0.9985,
       "reliability": 0.55
      },
      "decision_score": 67,
-     "stars": 3,
-     "confidence": "Medium"
-    },
-    {
-     "price": 11285.0,
-     "currency": "TWD",
-     "route": "TPE-HND",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-02-21",
-     "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:51+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.7827,
-     "score_components": {
-      "price": 0.837,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.9988,
-      "reliability": 0.55
-     },
-     "decision_score": 65,
      "stars": 3,
      "confidence": "Medium"
     },
@@ -6836,7 +6805,7 @@
      "arrival_time": null,
      "depart_date": "2027-01-31",
      "return_date": "2027-02-03",
-     "observed_at": "2026-12-23T00:22:50+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -6846,41 +6815,10 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
      "decision_score": 59,
-     "stars": 2,
-     "confidence": "Medium"
-    },
-    {
-     "price": 12885.0,
-     "currency": "TWD",
-     "route": "TPE-HND",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-01-17",
-     "return_date": "2027-01-21",
-     "observed_at": "2026-12-23T00:22:50+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.7495,
-     "score_components": {
-      "price": 0.742,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.9988,
-      "reliability": 0.55
-     },
-     "decision_score": 57,
      "stars": 2,
      "confidence": "Medium"
     },
@@ -6898,7 +6836,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-01",
      "return_date": "2027-02-04",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -6908,7 +6846,7 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
      "decision_score": 55,
@@ -6916,7 +6854,38 @@
      "confidence": "Medium"
     },
     {
-     "price": 13600.0,
+     "price": 13422.0,
+     "currency": "TWD",
+     "route": "TPE-HND",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-27",
+     "return_date": "2027-02-28",
+     "observed_at": "2026-12-23T20:36:00+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.7382,
+     "score_components": {
+      "price": 0.7101,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.9984,
+      "reliability": 0.55
+     },
+     "decision_score": 55,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
+     "price": 13459.0,
      "currency": "TWD",
      "route": "TPE-HND",
      "source": "aviasales",
@@ -6929,20 +6898,20 @@
      "arrival_time": null,
      "depart_date": "2027-02-25",
      "return_date": "2027-03-01",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7346,
+     "score": 0.7375,
      "score_components": {
-      "price": 0.6996,
+      "price": 0.7079,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
-     "decision_score": 54,
+     "decision_score": 55,
      "stars": 2,
      "confidence": "Medium"
     },
@@ -6971,6 +6940,37 @@
       "stops": 1.0,
       "airline": 0.62,
       "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 53,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
+     "price": 13952.0,
+     "currency": "TWD",
+     "route": "TPE-HND",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-01-27",
+     "return_date": "2027-02-02",
+     "observed_at": "2026-12-23T20:35:59+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.7272,
+     "score_components": {
+      "price": 0.6787,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
      "decision_score": 53,
@@ -7022,17 +7022,17 @@
      "arrival_time": null,
      "depart_date": "2027-01-25",
      "return_date": "2027-01-30",
-     "observed_at": "2026-12-23T00:22:50+00:00",
+     "observed_at": "2026-12-23T20:35:59+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7261,
+     "score": 0.726,
      "score_components": {
       "price": 0.6752,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
      "decision_score": 52,
@@ -7084,20 +7084,51 @@
      "arrival_time": null,
      "depart_date": "2027-02-07",
      "return_date": "2027-02-14",
-     "observed_at": "2026-12-23T00:22:51+00:00",
+     "observed_at": "2026-12-23T20:36:00+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7177,
+     "score": 0.7176,
      "score_components": {
       "price": 0.6513,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9988,
+      "freshness": 0.9984,
       "reliability": 0.55
      },
      "decision_score": 50,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
+     "price": 11285.0,
+     "currency": "TWD",
+     "route": "TPE-HND",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-21",
+     "return_date": "2027-03-14",
+     "observed_at": "2026-12-23T00:22:51+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.6029,
+     "score_components": {
+      "price": 0.837,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 49,
      "stars": 2,
      "confidence": "Medium"
     },
@@ -7281,37 +7312,6 @@
       "stops": 1.0,
       "airline": 0.6,
       "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 46,
-     "stars": 2,
-     "confidence": "Medium"
-    },
-    {
-     "price": 15474.0,
-     "currency": "TWD",
-     "route": "TPE-HND",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-02-05",
-     "return_date": "2027-02-13",
-     "observed_at": "2026-12-23T00:22:51+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.6957,
-     "score_components": {
-      "price": 0.5883,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.9988,
       "reliability": 0.55
      },
      "decision_score": 46,
@@ -7567,6 +7567,68 @@
      "confidence": "Medium"
     },
     {
+     "price": 16002.0,
+     "currency": "TWD",
+     "route": "TPE-HND",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-01-29",
+     "return_date": "2027-02-03",
+     "observed_at": "2026-12-23T20:35:59+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.6846,
+     "score_components": {
+      "price": 0.557,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.9984,
+      "reliability": 0.55
+     },
+     "decision_score": 43,
+     "stars": 1,
+     "confidence": "Medium"
+    },
+    {
+     "price": 12885.0,
+     "currency": "TWD",
+     "route": "TPE-HND",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-01-17",
+     "return_date": "2027-01-21",
+     "observed_at": "2026-12-23T00:22:50+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.5697,
+     "score_components": {
+      "price": 0.742,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 41,
+     "stars": 1,
+     "confidence": "Medium"
+    },
+    {
      "price": 12938.0,
      "currency": "TWD",
      "route": "TPE-HND",
@@ -7784,37 +7846,6 @@
      "confidence": "Medium"
     },
     {
-     "price": 14601.0,
-     "currency": "TWD",
-     "route": "TPE-HND",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-01-27",
-     "return_date": "2027-02-03",
-     "observed_at": "2026-12-11T03:19:00+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.5341,
-     "score_components": {
-      "price": 0.6402,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 33,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
      "price": 15039.0,
      "currency": "TWD",
      "route": "TPE-HND",
@@ -7873,6 +7904,37 @@
       "reliability": 0.55
      },
      "decision_score": 31,
+     "stars": 1,
+     "confidence": "Medium"
+    },
+    {
+     "price": 15474.0,
+     "currency": "TWD",
+     "route": "TPE-HND",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-05",
+     "return_date": "2027-02-13",
+     "observed_at": "2026-12-23T00:22:51+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.5159,
+     "score_components": {
+      "price": 0.5883,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 29,
      "stars": 1,
      "confidence": "Medium"
     },
@@ -8024,37 +8086,6 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.62,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 26,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
-     "price": 17442.0,
-     "currency": "TWD",
-     "route": "TPE-HND",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-01-29",
-     "return_date": "2027-02-02",
-     "observed_at": "2026-12-13T02:46:48+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.475,
-     "score_components": {
-      "price": 0.4715,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
       "freshness": 0.1,
       "reliability": 0.55
      },
@@ -8254,11 +8285,11 @@
    "route": "TPE-KIX",
    "origin": "TPE",
    "destination": "KIX",
-   "n_offers": 63,
+   "n_offers": 64,
    "route_stats": {
     "min": 5535.0,
     "median": 8779.0,
-    "n": 78091
+    "n": 78107
    },
    "best_option": {
     "price": 7296.0,
@@ -8297,7 +8328,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 73）、直飛、飛行 2h30m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 70、信心 High。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 73）、直飛、飛行 2h30m（時間 100）、資料154 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 70、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -8305,7 +8336,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-22T12:13:56+00:00",
-     "observed_age": "153 天前",
+     "observed_age": "154 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -8314,7 +8345,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "value_option": {
@@ -8354,7 +8385,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 73）、直飛、飛行 2h30m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 70、信心 High。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 73）、直飛、飛行 2h30m（時間 100）、資料154 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 70、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -8362,7 +8393,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-22T12:13:56+00:00",
-     "observed_age": "153 天前",
+     "observed_age": "154 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -8371,7 +8402,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "fastest_option": {
@@ -8411,7 +8442,7 @@
     },
     "stars": 3,
     "confidence": "High",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 73）、直飛、飛行 2h30m（時間 100）、資料153 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 70、信心 High。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 73）、直飛、飛行 2h30m（時間 100）、資料154 天前由 Google Flights (SerpAPI) 更新（新鮮度 10、來源可信度 80）。綜合決策分 70、信心 High。",
     "provenance": {
      "api": "Google Flights (SerpAPI)",
      "source": "google",
@@ -8419,7 +8450,7 @@
      "depart_date": "2027-03-19",
      "return_date": "2027-03-24",
      "observed_at": "2026-07-22T12:13:56+00:00",
-     "observed_age": "153 天前",
+     "observed_age": "154 天前",
      "ranking_rule": "FIE v1 · FASTEST · 飛行時間最短",
      "weights": {
       "price": 0.4,
@@ -8428,7 +8459,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "cheapest_option": {
@@ -8468,7 +8499,7 @@
     },
     "stars": 2,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 17%，屬近期低點（價格 74）、直飛、飛行時間資料累積中、資料92 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 55、信心 Medium。",
+    "explanation": "比中位價便宜 17%，屬近期低點（價格 74）、直飛、飛行時間資料累積中、資料93 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 55、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -8476,7 +8507,7 @@
      "depart_date": "2027-03-20",
      "return_date": "2027-03-25",
      "observed_at": "2026-09-21T18:17:39+00:00",
-     "observed_age": "92 天前",
+     "observed_age": "93 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -8485,7 +8516,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "ranked_results": [
@@ -8521,6 +8552,37 @@
      "confidence": "High"
     },
     {
+     "price": 7737.0,
+     "currency": "TWD",
+     "route": "TPE-KIX",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "GK"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-15",
+     "return_date": "2027-02-22",
+     "observed_at": "2026-12-23T20:36:14+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.8282,
+     "score_components": {
+      "price": 0.9727,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.58,
+      "freshness": 0.999,
+      "reliability": 0.55
+     },
+     "decision_score": 68,
+     "stars": 3,
+     "confidence": "Medium"
+    },
+    {
      "price": 8515.0,
      "currency": "TWD",
      "route": "TPE-KIX",
@@ -8534,7 +8596,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-10",
      "return_date": "2027-02-17",
-     "observed_at": "2026-12-23T00:23:01+00:00",
+     "observed_at": "2026-12-23T20:36:14+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -8544,7 +8606,7 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.58,
-      "freshness": 0.9992,
+      "freshness": 0.999,
       "reliability": 0.55
      },
      "decision_score": 64,
@@ -8596,17 +8658,17 @@
      "arrival_time": null,
      "depart_date": "2027-03-04",
      "return_date": "2027-03-08",
-     "observed_at": "2026-12-23T00:23:01+00:00",
+     "observed_at": "2026-12-23T20:36:16+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.8128,
+     "score": 0.8127,
      "score_components": {
       "price": 0.9226,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9992,
+      "freshness": 0.9991,
       "reliability": 0.55
      },
      "decision_score": 63,
@@ -8658,7 +8720,7 @@
      "arrival_time": null,
      "depart_date": "2027-03-14",
      "return_date": "2027-03-18",
-     "observed_at": "2026-12-23T00:23:01+00:00",
+     "observed_at": "2026-12-23T20:36:16+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -8668,7 +8730,38 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.55,
-      "freshness": 0.9992,
+      "freshness": 0.9991,
+      "reliability": 0.55
+     },
+     "decision_score": 61,
+     "stars": 3,
+     "confidence": "Medium"
+    },
+    {
+     "price": 8894.0,
+     "currency": "TWD",
+     "route": "TPE-KIX",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "VZ"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-03-15",
+     "return_date": "2027-03-22",
+     "observed_at": "2026-12-23T20:36:16+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.8028,
+     "score_components": {
+      "price": 0.9086,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.55,
+      "freshness": 0.9991,
       "reliability": 0.55
      },
      "decision_score": 61,
@@ -8700,6 +8793,37 @@
       "stops": 1.0,
       "airline": 0.62,
       "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 55,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
+     "price": 9952.0,
+     "currency": "TWD",
+     "route": "TPE-KIX",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-08",
+     "return_date": "2027-02-13",
+     "observed_at": "2026-12-23T20:36:14+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.7873,
+     "score_components": {
+      "price": 0.8501,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.999,
       "reliability": 0.55
      },
      "decision_score": 55,
@@ -9110,37 +9234,6 @@
      "confidence": "Medium"
     },
     {
-     "price": 11196.0,
-     "currency": "TWD",
-     "route": "TPE-KIX",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-02-08",
-     "return_date": "2027-02-13",
-     "observed_at": "2026-12-23T00:23:01+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.7633,
-     "score_components": {
-      "price": 0.7812,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.9992,
-      "reliability": 0.55
-     },
-     "decision_score": 47,
-     "stars": 2,
-     "confidence": "Medium"
-    },
-    {
      "price": 8705.0,
      "currency": "TWD",
      "route": "TPE-KIX",
@@ -9285,37 +9378,6 @@
      "score": 0.6254,
      "score_components": {
       "price": 0.9069,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.58,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 45,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
-     "price": 8954.0,
-     "currency": "TWD",
-     "route": "TPE-KIX",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "GK"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-03-15",
-     "return_date": "2027-03-24",
-     "observed_at": "2026-11-30T00:00:09+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.6249,
-     "score_components": {
-      "price": 0.9053,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.58,
@@ -9513,6 +9575,37 @@
      "confidence": "Medium"
     },
     {
+     "price": 11935.0,
+     "currency": "TWD",
+     "route": "TPE-KIX",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "GK"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-01-25",
+     "return_date": "2027-02-01",
+     "observed_at": "2026-12-23T20:36:12+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.7469,
+     "score_components": {
+      "price": 0.7403,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.58,
+      "freshness": 0.9989,
+      "reliability": 0.55
+     },
+     "decision_score": 42,
+     "stars": 1,
+     "confidence": "Medium"
+    },
+    {
      "price": 18920.0,
      "currency": "TWD",
      "route": "TPE-KIX",
@@ -9526,7 +9619,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-06",
      "return_date": "2027-02-10",
-     "observed_at": "2026-12-23T00:23:01+00:00",
+     "observed_at": "2026-12-23T20:36:14+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -9536,7 +9629,7 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9992,
+      "freshness": 0.999,
       "reliability": 0.55
      },
      "decision_score": 42,
@@ -10040,37 +10133,6 @@
      "confidence": "Medium"
     },
     {
-     "price": 12766.0,
-     "currency": "TWD",
-     "route": "TPE-KIX",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "VZ"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-01-25",
-     "return_date": "2027-01-27",
-     "observed_at": "2026-11-24T17:32:11+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.548,
-     "score_components": {
-      "price": 0.6943,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.55,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 26,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
      "price": 13033.0,
      "currency": "TWD",
      "route": "TPE-KIX",
@@ -10452,7 +10514,7 @@
    "route_stats": {
     "min": 8970.0,
     "median": 10870.0,
-    "n": 1084
+    "n": 1087
    },
    "best_option": {
     "price": 10134.0,
@@ -10468,7 +10530,7 @@
     "arrival_time": null,
     "depart_date": "2027-02-22",
     "return_date": "2027-02-27",
-    "observed_at": "2026-12-23T00:23:08+00:00",
+    "observed_at": "2026-12-23T20:36:25+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -10498,7 +10560,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-02-22",
      "return_date": "2027-02-27",
-     "observed_at": "2026-12-23T00:23:08+00:00",
+     "observed_at": "2026-12-23T20:36:25+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
@@ -10508,7 +10570,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "value_option": {
@@ -10525,7 +10587,7 @@
     "arrival_time": null,
     "depart_date": "2027-02-22",
     "return_date": "2027-02-27",
-    "observed_at": "2026-12-23T00:23:08+00:00",
+    "observed_at": "2026-12-23T20:36:25+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -10555,7 +10617,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-02-22",
      "return_date": "2027-02-27",
-     "observed_at": "2026-12-23T00:23:08+00:00",
+     "observed_at": "2026-12-23T20:36:25+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
@@ -10565,7 +10627,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "fastest_option": null,
@@ -10583,7 +10645,7 @@
     "arrival_time": null,
     "depart_date": "2027-02-22",
     "return_date": "2027-02-27",
-    "observed_at": "2026-12-23T00:23:08+00:00",
+    "observed_at": "2026-12-23T20:36:25+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -10613,7 +10675,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-02-22",
      "return_date": "2027-02-27",
-     "observed_at": "2026-12-23T00:23:08+00:00",
+     "observed_at": "2026-12-23T20:36:25+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
@@ -10623,7 +10685,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "ranked_results": [
@@ -10641,7 +10703,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-22",
      "return_date": "2027-02-27",
-     "observed_at": "2026-12-23T00:23:08+00:00",
+     "observed_at": "2026-12-23T20:36:25+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -10672,7 +10734,7 @@
      "arrival_time": null,
      "depart_date": "2027-02-21",
      "return_date": "2027-02-26",
-     "observed_at": "2026-12-23T00:23:08+00:00",
+     "observed_at": "2026-12-23T20:36:25+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -10916,7 +10978,7 @@
    "route_stats": {
     "min": 7740.0,
     "median": 11114.0,
-    "n": 1650
+    "n": 1653
    },
    "best_option": {
     "price": 12287.0,
@@ -10932,7 +10994,7 @@
     "arrival_time": null,
     "depart_date": "2027-01-13",
     "return_date": "2027-01-18",
-    "observed_at": "2026-12-23T00:22:57+00:00",
+    "observed_at": "2026-12-23T20:36:09+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -10942,7 +11004,7 @@
      "duration": 0.5,
      "stops": 1.0,
      "airline": 0.6,
-     "freshness": 0.9991,
+     "freshness": 0.9988,
      "reliability": 0.55
     },
     "decision_score": 55,
@@ -10962,7 +11024,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-01-13",
      "return_date": "2027-01-18",
-     "observed_at": "2026-12-23T00:22:57+00:00",
+     "observed_at": "2026-12-23T20:36:09+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
@@ -10972,7 +11034,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "value_option": {
@@ -10989,7 +11051,7 @@
     "arrival_time": null,
     "depart_date": "2027-01-13",
     "return_date": "2027-01-18",
-    "observed_at": "2026-12-23T00:22:57+00:00",
+    "observed_at": "2026-12-23T20:36:09+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -10999,7 +11061,7 @@
      "duration": 0.5,
      "stops": 1.0,
      "airline": 0.6,
-     "freshness": 0.9991,
+     "freshness": 0.9988,
      "reliability": 0.55
     },
     "decision_score": 55,
@@ -11019,7 +11081,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-01-13",
      "return_date": "2027-01-18",
-     "observed_at": "2026-12-23T00:22:57+00:00",
+     "observed_at": "2026-12-23T20:36:09+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
@@ -11029,7 +11091,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "fastest_option": null,
@@ -11087,7 +11149,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "ranked_results": [
@@ -11105,7 +11167,7 @@
      "arrival_time": null,
      "depart_date": "2027-01-13",
      "return_date": "2027-01-18",
-     "observed_at": "2026-12-23T00:22:57+00:00",
+     "observed_at": "2026-12-23T20:36:09+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -11115,7 +11177,7 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9991,
+      "freshness": 0.9988,
       "reliability": 0.55
      },
      "decision_score": 55,
@@ -11473,7 +11535,7 @@
    "route_stats": {
     "min": 5612.0,
     "median": 9684.0,
-    "n": 122107
+    "n": 122138
    },
    "best_option": {
     "price": 8381.0,
@@ -11489,7 +11551,7 @@
     "arrival_time": null,
     "depart_date": "2027-03-15",
     "return_date": "2027-03-22",
-    "observed_at": "2026-12-23T00:22:43+00:00",
+    "observed_at": "2026-12-23T20:35:52+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -11499,7 +11561,7 @@
      "duration": 0.5,
      "stops": 1.0,
      "airline": 0.6,
-     "freshness": 0.9985,
+     "freshness": 0.9981,
      "reliability": 0.55
     },
     "decision_score": 68,
@@ -11519,7 +11581,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-03-15",
      "return_date": "2027-03-22",
-     "observed_at": "2026-12-23T00:22:43+00:00",
+     "observed_at": "2026-12-23T20:35:52+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
@@ -11529,7 +11591,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "value_option": {
@@ -11546,7 +11608,7 @@
     "arrival_time": null,
     "depart_date": "2027-03-15",
     "return_date": "2027-03-22",
-    "observed_at": "2026-12-23T00:22:43+00:00",
+    "observed_at": "2026-12-23T20:35:52+00:00",
     "link": "",
     "provider": "travelpayouts",
     "raw_quality_score": 0.7,
@@ -11556,7 +11618,7 @@
      "duration": 0.5,
      "stops": 1.0,
      "airline": 0.6,
-     "freshness": 0.9985,
+     "freshness": 0.9981,
      "reliability": 0.55
     },
     "decision_score": 68,
@@ -11576,7 +11638,7 @@
      "provider": "travelpayouts",
      "depart_date": "2027-03-15",
      "return_date": "2027-03-22",
-     "observed_at": "2026-12-23T00:22:43+00:00",
+     "observed_at": "2026-12-23T20:35:52+00:00",
      "observed_age": "1 分鐘前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
@@ -11586,7 +11648,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "fastest_option": null,
@@ -11627,7 +11689,7 @@
     },
     "stars": 2,
     "confidence": "Medium",
-    "explanation": "比中位價便宜 20%，屬近期低點（價格 74）、直飛、飛行時間資料累積中、資料4 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 55、信心 Medium。",
+    "explanation": "比中位價便宜 20%，屬近期低點（價格 74）、直飛、飛行時間資料累積中、資料5 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 55、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -11635,7 +11697,7 @@
      "depart_date": "2027-02-20",
      "return_date": "2027-03-20",
      "observed_at": "2026-12-18T08:02:17+00:00",
-     "observed_age": "4 天前",
+     "observed_age": "5 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -11644,7 +11706,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "ranked_results": [
@@ -11662,7 +11724,7 @@
      "arrival_time": null,
      "depart_date": "2027-03-15",
      "return_date": "2027-03-22",
-     "observed_at": "2026-12-23T00:22:43+00:00",
+     "observed_at": "2026-12-23T20:35:52+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
@@ -11672,7 +11734,7 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9985,
+      "freshness": 0.9981,
       "reliability": 0.55
      },
      "decision_score": 68,
@@ -11680,7 +11742,7 @@
      "confidence": "Medium"
     },
     {
-     "price": 9270.0,
+     "price": 9038.0,
      "currency": "TWD",
      "route": "TPE-NRT",
      "source": "aviasales",
@@ -11693,20 +11755,20 @@
      "arrival_time": null,
      "depart_date": "2027-02-18",
      "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:42+00:00",
+     "observed_at": "2026-12-23T20:35:50+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.8052,
+     "score": 0.8103,
      "score_components": {
-      "price": 0.9014,
+      "price": 0.9164,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9984,
+      "freshness": 0.998,
       "reliability": 0.55
      },
-     "decision_score": 64,
+     "decision_score": 65,
      "stars": 3,
      "confidence": "Medium"
     },
@@ -11724,51 +11786,20 @@
      "arrival_time": null,
      "depart_date": "2027-02-19",
      "return_date": "2027-02-23",
-     "observed_at": "2026-12-23T00:22:42+00:00",
+     "observed_at": "2026-12-23T20:35:50+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.8052,
+     "score": 0.8051,
      "score_components": {
       "price": 0.9014,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9984,
+      "freshness": 0.998,
       "reliability": 0.55
      },
      "decision_score": 64,
-     "stars": 3,
-     "confidence": "Medium"
-    },
-    {
-     "price": 9595.0,
-     "currency": "TWD",
-     "route": "TPE-NRT",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "IT"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-02-21",
-     "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:42+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.7999,
-     "score_components": {
-      "price": 0.8805,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.62,
-      "freshness": 0.9984,
-      "reliability": 0.55
-     },
-     "decision_score": 62,
      "stars": 3,
      "confidence": "Medium"
     },
@@ -11786,17 +11817,17 @@
      "arrival_time": null,
      "depart_date": "2027-03-11",
      "return_date": "2027-03-14",
-     "observed_at": "2026-12-23T00:22:43+00:00",
+     "observed_at": "2026-12-23T20:35:52+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7749,
+     "score": 0.7748,
      "score_components": {
       "price": 0.8091,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.62,
-      "freshness": 0.9985,
+      "freshness": 0.9981,
       "reliability": 0.55
      },
      "decision_score": 57,
@@ -11835,30 +11866,30 @@
      "confidence": "Medium"
     },
     {
-     "price": 11130.0,
+     "price": 11005.0,
      "currency": "TWD",
      "route": "TPE-NRT",
      "source": "aviasales",
      "stops": 0,
      "duration": null,
      "airline": [
-      "GK"
+      "MM"
      ],
      "departure_time": null,
      "arrival_time": null,
-     "depart_date": "2027-01-17",
-     "return_date": "2027-01-21",
-     "observed_at": "2026-12-23T00:22:41+00:00",
+     "depart_date": "2027-02-27",
+     "return_date": "2027-02-28",
+     "observed_at": "2026-12-23T20:35:50+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7613,
+     "score": 0.766,
      "score_components": {
-      "price": 0.7816,
+      "price": 0.7897,
       "duration": 0.5,
       "stops": 1.0,
-      "airline": 0.58,
-      "freshness": 0.9984,
+      "airline": 0.6,
+      "freshness": 0.998,
       "reliability": 0.55
      },
      "decision_score": 55,
@@ -11928,6 +11959,37 @@
      "confidence": "Medium"
     },
     {
+     "price": 12067.0,
+     "currency": "TWD",
+     "route": "TPE-NRT",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "GK"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-01-27",
+     "return_date": "2027-02-02",
+     "observed_at": "2026-12-23T20:35:48+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.74,
+     "score_components": {
+      "price": 0.7213,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.58,
+      "freshness": 0.9979,
+      "reliability": 0.55
+     },
+     "decision_score": 50,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
      "price": 12089.0,
      "currency": "TWD",
      "route": "TPE-NRT",
@@ -11941,17 +12003,48 @@
      "arrival_time": null,
      "depart_date": "2027-01-31",
      "return_date": "2027-02-03",
-     "observed_at": "2026-12-23T00:22:41+00:00",
+     "observed_at": "2026-12-23T20:35:49+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7416,
+     "score": 0.7415,
      "score_components": {
       "price": 0.7199,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9984,
+      "freshness": 0.9979,
+      "reliability": 0.55
+     },
+     "decision_score": 50,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
+     "price": 12094.0,
+     "currency": "TWD",
+     "route": "TPE-NRT",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "MM"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-25",
+     "return_date": "2027-03-01",
+     "observed_at": "2026-12-23T20:35:50+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.7415,
+     "score_components": {
+      "price": 0.7196,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.6,
+      "freshness": 0.998,
       "reliability": 0.55
      },
      "decision_score": 50,
@@ -11972,17 +12065,17 @@
      "arrival_time": null,
      "depart_date": "2027-02-01",
      "return_date": "2027-02-04",
-     "observed_at": "2026-12-23T00:22:42+00:00",
+     "observed_at": "2026-12-23T20:35:50+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.7401,
+     "score": 0.74,
      "score_components": {
       "price": 0.7155,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
-      "freshness": 0.9984,
+      "freshness": 0.998,
       "reliability": 0.55
      },
      "decision_score": 50,
@@ -12145,37 +12238,6 @@
      "confidence": "Medium"
     },
     {
-     "price": 12611.0,
-     "currency": "TWD",
-     "route": "TPE-NRT",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-02-25",
-     "return_date": "2027-03-01",
-     "observed_at": "2026-12-23T00:22:42+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.7299,
-     "score_components": {
-      "price": 0.6863,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.9984,
-      "reliability": 0.55
-     },
-     "decision_score": 48,
-     "stars": 2,
-     "confidence": "Medium"
-    },
-    {
      "price": 9340.0,
      "currency": "TWD",
      "route": "TPE-NRT",
@@ -12261,6 +12323,37 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.58,
+      "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 46,
+     "stars": 2,
+     "confidence": "Medium"
+    },
+    {
+     "price": 9595.0,
+     "currency": "TWD",
+     "route": "TPE-NRT",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "IT"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-21",
+     "return_date": "2027-03-14",
+     "observed_at": "2026-12-23T00:22:42+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.6202,
+     "score_components": {
+      "price": 0.8805,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.62,
       "freshness": 0.1,
       "reliability": 0.55
      },
@@ -12623,17 +12716,17 @@
      "arrival_time": null,
      "depart_date": "2027-02-07",
      "return_date": "2027-02-14",
-     "observed_at": "2026-12-23T00:22:42+00:00",
+     "observed_at": "2026-12-23T20:35:50+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.6953,
+     "score": 0.6952,
      "score_components": {
       "price": 0.5931,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.58,
-      "freshness": 0.9984,
+      "freshness": 0.998,
       "reliability": 0.55
      },
      "decision_score": 42,
@@ -12641,30 +12734,30 @@
      "confidence": "Medium"
     },
     {
-     "price": 15811.0,
+     "price": 15407.0,
      "currency": "TWD",
      "route": "TPE-NRT",
      "source": "aviasales",
      "stops": 0,
      "duration": null,
      "airline": [
-      "GK"
+      "TR"
      ],
      "departure_time": null,
      "arrival_time": null,
-     "depart_date": "2027-02-05",
-     "return_date": "2027-02-13",
-     "observed_at": "2026-12-23T00:22:42+00:00",
+     "depart_date": "2027-01-29",
+     "return_date": "2027-02-03",
+     "observed_at": "2026-12-23T20:35:49+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.6558,
+     "score": 0.6668,
      "score_components": {
-      "price": 0.4802,
+      "price": 0.5062,
       "duration": 0.5,
       "stops": 1.0,
-      "airline": 0.58,
-      "freshness": 0.9984,
+      "airline": 0.6,
+      "freshness": 0.9979,
       "reliability": 0.55
      },
      "decision_score": 42,
@@ -12685,17 +12778,17 @@
      "arrival_time": null,
      "depart_date": "2027-01-25",
      "return_date": "2027-01-30",
-     "observed_at": "2026-12-23T00:22:41+00:00",
+     "observed_at": "2026-12-23T20:35:48+00:00",
      "link": "",
      "provider": "travelpayouts",
      "raw_quality_score": 0.7,
-     "score": 0.6251,
+     "score": 0.625,
      "score_components": {
       "price": 0.4012,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.55,
-      "freshness": 0.9984,
+      "freshness": 0.9979,
       "reliability": 0.55
      },
      "decision_score": 42,
@@ -12951,6 +13044,37 @@
      "confidence": "Medium"
     },
     {
+     "price": 11130.0,
+     "currency": "TWD",
+     "route": "TPE-NRT",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "GK"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-01-17",
+     "return_date": "2027-01-21",
+     "observed_at": "2026-12-23T00:22:41+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.5816,
+     "score_components": {
+      "price": 0.7816,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.58,
+      "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 39,
+     "stars": 1,
+     "confidence": "Medium"
+    },
+    {
      "price": 11508.0,
      "currency": "TWD",
      "route": "TPE-NRT",
@@ -13197,37 +13321,6 @@
      "confidence": "Medium"
     },
     {
-     "price": 13597.0,
-     "currency": "TWD",
-     "route": "TPE-NRT",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "MM"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-02-27",
-     "return_date": "2027-03-02",
-     "observed_at": "2026-08-31T02:17:33+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.528,
-     "score_components": {
-      "price": 0.6228,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.6,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 27,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
      "price": 14093.0,
      "currency": "TWD",
      "route": "TPE-NRT",
@@ -13259,37 +13352,6 @@
      "confidence": "Medium"
     },
     {
-     "price": 14279.0,
-     "currency": "TWD",
-     "route": "TPE-NRT",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "GK"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-01-27",
-     "return_date": "2027-02-03",
-     "observed_at": "2026-12-11T03:18:52+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.5106,
-     "score_components": {
-      "price": 0.5789,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.58,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 26,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
      "price": 14360.0,
      "currency": "TWD",
      "route": "TPE-NRT",
@@ -13310,37 +13372,6 @@
      "score": 0.5088,
      "score_components": {
       "price": 0.5737,
-      "duration": 0.5,
-      "stops": 1.0,
-      "airline": 0.58,
-      "freshness": 0.1,
-      "reliability": 0.55
-     },
-     "decision_score": 26,
-     "stars": 1,
-     "confidence": "Medium"
-    },
-    {
-     "price": 14575.0,
-     "currency": "TWD",
-     "route": "TPE-NRT",
-     "source": "aviasales",
-     "stops": 0,
-     "duration": null,
-     "airline": [
-      "GK"
-     ],
-     "departure_time": null,
-     "arrival_time": null,
-     "depart_date": "2027-01-29",
-     "return_date": "2027-02-02",
-     "observed_at": "2026-12-13T02:46:37+00:00",
-     "link": "",
-     "provider": "travelpayouts",
-     "raw_quality_score": 0.7,
-     "score": 0.5039,
-     "score_components": {
-      "price": 0.5598,
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.58,
@@ -13406,6 +13437,37 @@
       "duration": 0.5,
       "stops": 1.0,
       "airline": 0.6,
+      "freshness": 0.1,
+      "reliability": 0.55
+     },
+     "decision_score": 26,
+     "stars": 1,
+     "confidence": "Medium"
+    },
+    {
+     "price": 15811.0,
+     "currency": "TWD",
+     "route": "TPE-NRT",
+     "source": "aviasales",
+     "stops": 0,
+     "duration": null,
+     "airline": [
+      "GK"
+     ],
+     "departure_time": null,
+     "arrival_time": null,
+     "depart_date": "2027-02-05",
+     "return_date": "2027-02-13",
+     "observed_at": "2026-12-23T00:22:42+00:00",
+     "link": "",
+     "provider": "travelpayouts",
+     "raw_quality_score": 0.7,
+     "score": 0.4761,
+     "score_components": {
+      "price": 0.4802,
+      "duration": 0.5,
+      "stops": 1.0,
+      "airline": 0.58,
       "freshness": 0.1,
       "reliability": 0.55
      },
@@ -13710,7 +13772,7 @@
     },
     "stars": 1,
     "confidence": "Medium",
-    "explanation": "高於中位價 28%（價格 0）、直飛、飛行時間資料累積中、資料48 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
+    "explanation": "高於中位價 28%（價格 0）、直飛、飛行時間資料累積中、資料49 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -13718,7 +13780,7 @@
      "depart_date": "2027-02-13",
      "return_date": "2027-02-20",
      "observed_at": "2026-11-04T09:00:51+00:00",
-     "observed_age": "48 天前",
+     "observed_age": "49 天前",
      "ranking_rule": "FIE v1 · BEST · 綜合最高分",
      "weights": {
       "price": 0.4,
@@ -13727,7 +13789,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "value_option": {
@@ -13767,7 +13829,7 @@
     },
     "stars": 1,
     "confidence": "Medium",
-    "explanation": "高於中位價 28%（價格 0）、直飛、飛行時間資料累積中、資料48 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
+    "explanation": "高於中位價 28%（價格 0）、直飛、飛行時間資料累積中、資料49 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -13775,7 +13837,7 @@
      "depart_date": "2027-02-13",
      "return_date": "2027-02-20",
      "observed_at": "2026-11-04T09:00:51+00:00",
-     "observed_age": "48 天前",
+     "observed_age": "49 天前",
      "ranking_rule": "FIE v1 · VALUE · 高CP值",
      "weights": {
       "price": 0.4,
@@ -13784,7 +13846,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "fastest_option": null,
@@ -13825,7 +13887,7 @@
     },
     "stars": 1,
     "confidence": "Medium",
-    "explanation": "高於中位價 28%（價格 0）、直飛、飛行時間資料累積中、資料48 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
+    "explanation": "高於中位價 28%（價格 0）、直飛、飛行時間資料累積中、資料49 天前由 Travelpayouts / Aviasales 快取 更新（新鮮度 10、來源可信度 55）。綜合決策分 26、信心 Medium。",
     "provenance": {
      "api": "Travelpayouts / Aviasales 快取",
      "source": "aviasales",
@@ -13833,7 +13895,7 @@
      "depart_date": "2027-02-13",
      "return_date": "2027-02-20",
      "observed_at": "2026-11-04T09:00:51+00:00",
-     "observed_age": "48 天前",
+     "observed_age": "49 天前",
      "ranking_rule": "FIE v1 · CHEAPEST · 價格最低",
      "weights": {
       "price": 0.4,
@@ -13842,7 +13904,7 @@
       "source_reliability": 0.15,
       "confidence": 0.15
      },
-     "decided_at": "2026-12-23T00:23:19+00:00"
+     "decided_at": "2026-12-23T20:36:38+00:00"
     }
    },
    "ranked_results": [
